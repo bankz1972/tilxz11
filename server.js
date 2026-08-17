@@ -101,7 +101,6 @@ app.post("/verify", async (req, res) => {
   res.json({ success: true });
 });
 
-
 app.listen(process.env.PORT || 3000, () => {
   console.log("verify server listening");
   console.log("Note: In-memory key storage is used. Keys are lost on restart.");

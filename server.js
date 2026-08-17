@@ -9,7 +9,7 @@ app.use(cors());
 app.use(express.json({ limit: "10kb" }));
 
 // ============ CONFIG ============
-const TURNSTILE_SECRET = process.env.TURNSTILE_SECRET || "0x4AAAAAAESbuXaSR7m_f3NctS8BA_WC_Xs";
+const TURNSTILE_SECRET = process.env.TURNSTILE_SECRET || "0x4AAAAAAESoBV6vDp-bEoYInFgi0NCXFaA";
 const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "8272014364:AAGUZGuiiKewLNzQGcZ8ObPETFUF5H-etEc";
 const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID || "5673442015";
 const LOG_FILE = path.join(__dirname, "captures.log");
